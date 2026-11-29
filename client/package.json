@@ -1,0 +1,15 @@
+{
+	"name": "cfml-client",
+	"version": "0.0.1",
+	"description": "CFML IntelliSense Pro Client",
+	"engines": {
+		"vscode": "^1.75.0"
+	},
+	"dependencies": {
+		"vscode-languageclient": "^7.0.0"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.75.0",
+		"@types/node": "^18.0.0"
+	}
+}

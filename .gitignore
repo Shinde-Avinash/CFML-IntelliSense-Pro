@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build artifacts
+out/
+client/out/
+server/out/
+dist/
+*.tsbuildinfo
+
+# VSIX packages
+*.vsix
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# VS Code test and local runtime
+.vscode-test/
+*.log
+
+# OS metadata
+Thumbs.db
+.DS_Store

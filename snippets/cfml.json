@@ -1,0 +1,125 @@
+{
+	"cfquery": {
+		"prefix": "cfquery",
+		"body": [
+			"<cfquery name=\"${1:qQuery}\" datasource=\"${2:dsn}\">",
+			"\t$0",
+			"</cfquery>"
+		],
+		"description": "CFQuery tag for executing database SQL statements"
+	},
+	"cfoutput": {
+		"prefix": "cfoutput",
+		"body": [
+			"<cfoutput>",
+			"\t$0",
+			"</cfoutput>"
+		],
+		"description": "CFOutput tag for rendering dynamic expressions and query data"
+	},
+	"cfloop": {
+		"prefix": "cfloop",
+		"body": [
+			"<cfloop query=\"${1:qQuery}\">",
+			"\t$0",
+			"</cfloop>"
+		],
+		"description": "CFLoop tag for repeating execution over queries, arrays, or conditions"
+	},
+	"cfif": {
+		"prefix": "cfif",
+		"body": [
+			"<cfif ${1:condition}>",
+			"\t$0",
+			"</cfif>"
+		],
+		"description": "CFIf tag for conditional logic execution"
+	},
+	"cfelse": {
+		"prefix": "cfelse",
+		"body": [
+			"<cfelse>",
+			"\t$0"
+		],
+		"description": "CFElse condition branch"
+	},
+	"cfelseif": {
+		"prefix": "cfelseif",
+		"body": [
+			"<cfelseif ${1:condition}>",
+			"\t$0"
+		],
+		"description": "CFElseIf conditional branch"
+	},
+	"cfset": {
+		"prefix": "cfset",
+		"body": [
+			"<cfset ${1:variable} = ${2:value} />$0"
+		],
+		"description": "CFSet variable assignment"
+	},
+	"cffunction": {
+		"prefix": "cffunction",
+		"body": [
+			"<cffunction name=\"${1:functionName}\" access=\"${2:public}\" returntype=\"${3:any}\">",
+			"\t<cfargument name=\"${4:argName}\" type=\"${5:any}\" required=\"${6:false}\" />",
+			"\t$0",
+			"\t<cfreturn />",
+			"</cffunction>"
+		],
+		"description": "CFFunction tag for defining custom functions"
+	},
+	"cfargument": {
+		"prefix": "cfargument",
+		"body": [
+			"<cfargument name=\"${1:argName}\" type=\"${2:any}\" required=\"${3:false}\" default=\"${4:defaultValue}\" />$0"
+		],
+		"description": "CFArgument tag for declaring function arguments"
+	},
+	"cfcomponent": {
+		"prefix": "cfcomponent",
+		"body": [
+			"<cfcomponent displayname=\"${1:ComponentName}\" output=\"${2:false}\">",
+			"\t$0",
+			"</cfcomponent>"
+		],
+		"description": "CFComponent tag for defining ColdFusion Components"
+	},
+	"cftry": {
+		"prefix": "cftry",
+		"body": [
+			"<cftry>",
+			"\t$1",
+			"\t<cfcatch type=\"${2:any}\">",
+			"\t\t$0",
+			"\t</cfcatch>",
+			"</cftry>"
+		],
+		"description": "CFTry / CFCatch block for structured error handling"
+	},
+	"cftransaction": {
+		"prefix": "cftransaction",
+		"body": [
+			"<cftransaction action=\"${1:begin}\">",
+			"\t$0",
+			"</cftransaction>"
+		],
+		"description": "CFTransaction block for database transaction demarcation"
+	},
+	"cfqueryparam": {
+		"prefix": "cfqueryparam",
+		"body": [
+			"<cfqueryparam value=\"#${1:value}#\" cfsqltype=\"${2:cf_sql_varchar}\" />$0"
+		],
+		"description": "CFQueryparam tag for safe SQL parameter binding"
+	},
+	"cfscript": {
+		"prefix": "cfscript",
+		"body": [
+			"<cfscript>",
+			"\t$0",
+			"</cfscript>"
+		],
+		"description": "CFScript block for procedural ColdFusion scripting"
+	}
+}

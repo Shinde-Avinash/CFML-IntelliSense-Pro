@@ -1,0 +1,12 @@
+.vscode/**
+.git/**
+.gitignore
+**/tsconfig*.json
+**/*.map
+client/src/**
+server/src/**
+server/node_modules/@types/**
+server/node_modules/mocha/**
+server/node_modules/chai/**
+server/node_modules/ts-node/**
+*.vsix

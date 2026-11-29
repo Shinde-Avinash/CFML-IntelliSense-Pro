@@ -1,0 +1,24 @@
+{
+	"name": "cfml-server",
+	"version": "0.0.1",
+	"description": "CFML IntelliSense Pro Server",
+	"engines": {
+		"node": "*"
+	},
+	"scripts": {
+		"test": "mocha -r ts-node/register \"src/**/*.test.ts\""
+	},
+	"dependencies": {
+		"dotenv": "^16.4.5",
+		"vscode-languageserver": "^7.0.0",
+		"vscode-languageserver-textdocument": "^1.0.1"
+	},
+	"devDependencies": {
+		"@types/chai": "^5.2.3",
+		"@types/mocha": "^10.0.10",
+		"@types/node": "^18.0.0",
+		"chai": "^6.2.1",
+		"mocha": "^11.7.5",
+		"ts-node": "^10.9.2"
+	}
+}
