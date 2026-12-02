@@ -2,9 +2,9 @@
 	"name": "cfml-intellisense-pro",
 	"displayName": "CFML IntelliSense Pro",
 	"description": "Next-generation VS Code extension for ColdFusion (CFML) with AI-inspired productivity features.",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"license": "MIT",
-	"publisher": "cfml-pro",
+	"publisher": "AvinashShinde",
 	"author": {
 		"name": "Avinash Shinde",
 		"url": "https://github.com/Shinde-Avinash"
